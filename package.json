@@ -1,11 +1,11 @@
 {
-  "name": "@darrenyao/server-dingtalk",
+  "name": "@iflow-mcp/darrenyao-server-dingtalk",
   "version": "0.1.1",
   "description": "DingTalk MCP Server for Model Context Protocol",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "bin": {
-    "mcp-dingtalk": "./dist/index.js"
+    "iflow-mcp-darrenyao-server-dingtalk": "./dist/index.js"
   },
   "scripts": {
     "build": "tsc",

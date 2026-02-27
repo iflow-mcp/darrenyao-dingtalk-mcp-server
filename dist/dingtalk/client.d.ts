@@ -8,6 +8,8 @@ export interface UserInfo {
     org_email?: string;
     telephone?: string;
     hired_date?: number;
+    unionid?: string;
+    title?: string;
 }
 export interface Auth {
     getAppAccessToken(): Promise<string>;
